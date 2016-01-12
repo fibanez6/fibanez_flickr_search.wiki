@@ -1,6 +1,6 @@
 # Fibanez Flickr Search
 
-This project is a small Angular project which uses Flickr API
+This project is a small Angular project (v1.4.8) to search for images on Flickr.
 
 [Live](http://angular.fibanez.com/flickrSearch/#/)
 
