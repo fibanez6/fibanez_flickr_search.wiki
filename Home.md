@@ -7,7 +7,7 @@ This project is a small Angular project (v1.4.8) to search for images on Flickr.
 ## Technologies:  
 * NodeJS v0.12.7  
 * Bootstrap v3.3.6  
-* Angular v1.3.15  
+* Angular v1.4.8  
 * Bower v1.6.5  
 * Grunt v0.4.5  
 
