@@ -29,7 +29,7 @@ or
 
 ## Browser  
 
-Go to http://localhost:3000/flickrSearch/#/
+    Go to http://localhost:3000/flickrSearch/#/
 
 
 [git]: http://git-scm.com/
