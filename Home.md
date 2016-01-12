@@ -15,6 +15,12 @@ This project is a small Angular project (v1.4.8) to search for images on Flickr.
     npm install
     bower install
 
+## Add your Flickr API key
+
+Add your Flickr API key in [/flickrSearch/services/flickr-services.js](https://github.com/fibanez6/fibanez_flickr_search/blob/master/flickrSearch/services/flickr-services.js#L9), where:
+
+    self.api_key = "put_api_key";
+
 ## How to run it  
     grunt run-dev  -> Development 
 or 
