@@ -2,6 +2,8 @@
 
 This project is a small Angular project which uses Flickr API
 
+[Live](http://angular.fibanez.com/flickrSearch/#/)
+
 ## Technologies:  
 * NodeJS v0.12.7  
 * Bootstrap v3.3.6  
