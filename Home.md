@@ -27,6 +27,11 @@ or
 
     grunt run-prod -> Production
 
+## Browser  
+
+Go to http://localhost:3000/flickrSearch/#/
+
+
 [git]: http://git-scm.com/
 [bower]: http://bower.io
 [npm]: https://www.npmjs.org/
