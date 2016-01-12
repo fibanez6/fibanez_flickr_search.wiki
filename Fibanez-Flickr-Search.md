@@ -1,5 +1,3 @@
-# Fibanez Flickr Search
-
 This project is a small Angular project which uses Flickr API
 
 ## Technologies:  
