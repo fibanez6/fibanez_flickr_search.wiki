@@ -29,7 +29,7 @@ or
 
 ## Browser  
 
-Got to:  
+Go to:  
 
     http://localhost:3000/flickrSearch/#/
 
